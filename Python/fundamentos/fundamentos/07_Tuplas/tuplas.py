@@ -19,7 +19,7 @@ print(gato[0]) #Imprime: Miu
 #Recuerda que las tuplas son inmutables, por lo que al intentar cambiar el valor de algún índice obtendremos 
 # un TypeError:
 
-gato[0] = "Michi" #ERROR: TypeError: 'tuple' object does not support item assignment
+#gato[0] = "Michi" #ERROR: TypeError: 'tuple' object does not support item assignment
 #A pesar de esto, podemos agregar elementos a las tuplas o hacer slicing.
 
 gato = gato + ("4.1",)
