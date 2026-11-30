@@ -45,7 +45,10 @@ print(parte1)
 
 
 #🗂️ Acceder a los valores
-#Regresando a la analogía de la cajonera, cada cajón está numerado comenzando por el 0. Nuestro primer cajón (índice 0) tiene “pantalones”, el segundo cajón (índice 1) tiene “camisas”, y así por cada cajón. Cada cajón está representado por un número, al cual lo conocemos como índice; este sirve como dirección/posición única que apunta a cada ítem dentro del mueble. Para acceder a ellos lo haremos de la siguiente manera:
+#Regresando a la analogía de la cajonera, cada cajón está numerado comenzando por el 0. Nuestro primer cajón (índice 0) 
+# tiene “pantalones”, el segundo cajón (índice 1) tiene “camisas”, y así por cada cajón. Cada cajón está representado 
+# por un número, al cual lo conocemos como índice; este sirve como dirección/posición única que apunta a cada ítem 
+# dentro del mueble. Para acceder a ellos lo haremos de la siguiente manera:
 
 cajonera = ["pantalones", "camisetas", "calcetines"]
 print(cajonera[0]) #Accedemos al cajón con índice 0. Imprime: "pantalones"
@@ -59,43 +62,78 @@ print(cajonera) #Imprime: ['pantalones', 'sueters', 'calcetines']
 
 cajonera.append("vestidos") #Agregamos "vestidos" al final de la lista
 print(cajonera) #Imprime: ['pantalones', 'sueters', 'calcetines', 'vestidos']
+
+#Añadir 4 elementos más a la lista cajonera.
+cajonera.append("faldas")
+cajonera.append("pijamas")
+cajonera.append("zapatos")
+cajonera.append("gorros")
+
+print(", ".join(cajonera))
 #✂️ Slicing
 #Algo de gran utilidad en Python es algo llamado Slicing o “Troceado”, que nos permite regresar una copia 
-#de parte de nuestra lista en base a índices específicos. La síntaxis utilizada es: [x:y], donde x es el índice inicial 
-#y y el índice final.
+#de parte de nuestra lista en base a índices específicos. La síntaxis utilizada es: [x:y], donde x es el índice
+#inicial y y el índice final.
 
 lista_grande = [2, 4, 6, 8, 10, 12, 14, 16]
 print(lista_grande[3:]) #Imprime:[8, 10, 12, 14, 16]
 print(lista_grande[:6]) #Imprime:[2, 4, 6, 8, 10, 12]
 print(lista_grande[3:6]) #Imprime:[8, 10, 12]
+
+#Crear una lista de numeros del 3 al 30 de 3 y utilizar slicing para imprimir los siguientes rangos:
+#1° Entre 9 y 15 
+#2° Superiores a 21
+#3° Inferiores a 18
+#4°entre 15 y 27
+lista_num = [3, 6, 9, 12, 15, 18, 21,  24, 27, 30]
+
+
 #🛠️ Funciones integradas
-#Existen múltiples funciones integradas que pueden utilizarse para secuencias todas las secuencias, incluídas tuplas y cadenas. Pero, ¿a qué nos referimos con secuencia? Piensa en una secuencia como cualquier cosa sobre la que podamos recorrer. A continuación te presentamos una función que utilizarás constantemente:
+#Existen múltiples funciones integradas que pueden utilizarse para secuencias todas las secuencias, incluídas
+#  tuplas y cadenas. Pero, ¿a qué nos referimos con secuencia? Piensa en una secuencia como cualquier cosa 
+# sobre la que podamos recorrer. A continuación te presentamos una función que utilizarás constantemente:
 
 #len(secuencia): #Regresa la cantidad de elementos en la secuencia.
 vocales = ['a', 'e', 'i', 'o', 'u']
 print(len(vocales)) #Imprime: 5
  
-
+#ejemplo:
+numero_aleatorios = (3, 65, 44, 33, 67, 48, 33, 333,)
 #📏 Ejemplos de funciones para secuencias
 #len(secuencia): #devuelve la longitud (cantidad de elementos) de una secuencia.
+print("Largo de variables es de: ", len(numero_aleatorios))
 #max(secuencia): #devuelve el valor más alto en una secuencia.
+print("El numero mas alto es: ", max(numero_aleatorios))
 #min(secuencia): #devuelve el valor más bajo en una secuencia.
+print("Numero mas bajo: ", min(numero_aleatorios))
 #sorted(secuencia): #devuelve una secuencia ordenada.
+print("Lista ordenada: ", sorted(numero_aleatorios))
 
 #Encuentra más funciones integradas que te pueden ser de utilidad aquí.
 #🧪 Métodos específicos de Listas
-#Ya vimos que con el método .append() agregamos elementos al final de nuestra lista, este es un ejemplo de un método
-#  integrado para listas. Los métodos que veremos a continuación son únicamente para listas y no podrán ser utilizados
-#  para otros tipos de datos. La sintaxis de estos métodos es colocar primero la lista, seguida de un punto y después el
-#  método, como por ejemplo:
+#Ya vimos que con el método .append() agregamos elementos al final de nuestra lista, este es un ejemplo de un 
+#método integrado para listas. Los métodos que veremos a continuación son únicamente para listas y no podrán ser utilizados
+#para otros tipos de datos. La sintaxis de estos métodos es colocar primero la lista, seguida de un punto y
+#después el método, como por ejemplo:
 
 frozen = ["Elsa", "Anna", "Olaf"]
 frozen.pop() #Sintaxis: nombre_lista.funcion()
 print(frozen) #Imprime: ['Elsa', 'Anna']
 #Algunos métodos comunes para las listas son:
-
+lista_serie = ["Mha", "Pokemon", "ElChapulinColorado", "Simpsons", "TomAndJerry"]
 #list.append(valor): #añade un valor al final de la lista.
-#list.pop(índice): #elimina un valor en la posición dada. Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
-#list.index(valor): #devuelve el índice (posición) del valor dado si existe en la lista y genera un error si no existe.
+lista_serie.append("HoraDeAventura")
+#list.pop(índice): #elimina un valor en la posición dada. Si no se pasa ningún parámetro,
+#se eliminará el último valor en la lista.
+serie_eliminada = lista_serie.pop(3)
+ultimaSerie = lista_serie() #elimina la ultima
+
+#list.index(valor): #devuelve el índice (posición) del valor dado si existe en 
+# la lista y genera un error si no existe.
+print("El indice de Hora de aventura es",  lista_serie.index("Hora"))
 #list.reverse(): #invierte el orden de los elementos, en su lugar.
+lista_serie.reverse()
+print(lista_serie)
 #list.sort(): #ordena los elementos de menor a mayor, o alfabéticamente para cadenas.
+lista_serie.sort()
+print(lista_serie)
