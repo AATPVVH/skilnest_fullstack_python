@@ -67,3 +67,26 @@ print(f"Me encanta comer {comida1} y {comida2}")
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
 # (tu código aquí)
+print(f"""¡ME ENCANTA COMER {comida1.upper()} y {comida2.upper()} """)
+
+#Desafio extra
+#Crear una lista cona las letras separadas de la palabra
+#"Parangaricutiramicuatro"
+#Crear cuatro variables com palabras utilizando letras de esta lista
+
+letras = -["P", "A", "R", "A", "N", "G", "A", "R", "I", "C", "U", "T", "I", "R", "A", "M", "I", "C", "U",
+            "A", "T", "R", "O"]
+
+#Parar
+palabra1 = letras[0] + letras[1] + letras[2] + letras[3] + letras[2]
+
+#Raro
+palabra2 = letras[2] + letras[1] + letras[2] + letras[22]
+
+#aura
+palabra3 = letras[1] + letras[10] + letras[2] + letras[3]
+
+#true 
+palabra4 = letras[20] + letras[21] + letras[10] 
+
+print(f"Deberias dejar de ser tan {palabra1} y {palabra2} en volverte un {palabra3}boy, {palabra4}")
